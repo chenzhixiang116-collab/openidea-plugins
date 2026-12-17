@@ -1,0 +1,6 @@
+repository = "https://github.com/chenzhixiang116-collab/AA-GUI"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/chenzhixiang116-collab/AA-GUI/releases/download/v0.1.0/chenzhixiang116-collab.aa-gui-0.1.0.oiplugin"
+sha256 = "70317564d7a57496df889d687191c7dab97b4c90150c68ae2d70878fe2fc03d2"
